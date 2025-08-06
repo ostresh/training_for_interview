@@ -9,3 +9,5 @@ def binary_search(arr, target):
         else:
             right = mid - 1
     return -1
+
+# i'm in a github!
